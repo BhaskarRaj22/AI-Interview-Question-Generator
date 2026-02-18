@@ -46,6 +46,4 @@ python main.py
 - Improve resume parsing logic in `resume_parser.py`
 - Extend interview flow in `interview_engine.py`
 - Add more NLP features in `utils.py`
-
-## Developer credit
-Developer: tubakhxn
+
