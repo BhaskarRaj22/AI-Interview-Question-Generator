@@ -40,7 +40,7 @@ AI Interview Question Generator is a Python application that analyzes a candidat
 python main.py
 ```
 
-## How to Fork and Extend
+## Any new feature changes can be done in this files for better engagement. 
 - Add new question templates in `question_generator.py`
 - Improve resume parsing logic in `resume_parser.py`
 - Extend interview flow in `interview_engine.py`
