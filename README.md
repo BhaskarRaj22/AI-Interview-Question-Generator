@@ -9,7 +9,6 @@ AI Interview Question Generator is a Python application that analyzes a candidat
 - Generate technical, behavioral, and project-based questions
 - Simulate an interview: ask questions, accept answers, move to next
 - Select question difficulty: Easy, Medium, Hard
-- 100% Python, no paid APIs
 
 ## Resume Upload Instructions
 - Place your resume file (PDF or .txt) in the project directory
